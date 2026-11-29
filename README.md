@@ -1,11 +1,17 @@
 # Student Portfolio
 
-This is my first Git version control project.
+This is my first GitHub project.
 
-## Technologies
+## Technologies Used
+
 - HTML
 - CSS
 - Git
+- GitHub
 
-## Author
-Student Name
+## Learning Objectives
+
+- Learn Git commands
+- Understand GitHub
+- Practice version control
+
